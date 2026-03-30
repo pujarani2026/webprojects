@@ -1,0 +1,83 @@
+body {
+  font-family: Arial;
+}
+
+/* Top bar */
+.topbar {
+  background: #ff6b57;
+  padding: 5px;
+}
+
+/* Navbar */
+.navbar a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+/* Hero */
+.hero {
+  background: #f8d7b5;
+  padding: 60px 0;
+}
+
+.hero h1 {
+  font-weight: bold;
+}
+
+.hero-img {
+  max-height: 300px;
+}
+
+/* Stats */
+.stats {
+  margin-top: 40px;
+}
+
+.stats .card {
+  border-radius: 10px;
+}
+
+.stats .active {
+  background: #28a745;
+  color: white;
+}
+
+/* Categories */
+.cat {
+  background: #f1f1f1;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Course */
+.course img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+}
+
+/* Review */
+.review {
+  background: #cfe2e2;
+  padding: 50px 0;
+}
+
+/* Gurus */
+.guru {
+  border-radius: 50%;
+  width: 80px;
+}
+
+/* Subscribe */
+.subscribe {
+  background: #f5d6a3;
+  padding: 40px 0;
+}
+
+/* Footer */
+.footer {
+  background: #2c2f36;
+  padding: 40px 0;
+}
